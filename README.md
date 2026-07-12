@@ -1,5 +1,7 @@
 # 😊 Facial Emotion Detection — Cascaded CNN → ANN Pipeline
 
+Model files hosted on Hugging Face Spaces due to GitHub file size limits.
+
 A deep learning web app that detects human emotions from face images using a two-stage cascaded architecture.
 
 ![Python](https://img.shields.io/badge/Python-3.x-blue?logo=python)
